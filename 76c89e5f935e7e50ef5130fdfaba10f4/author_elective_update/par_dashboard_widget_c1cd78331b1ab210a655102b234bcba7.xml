@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="DELETE">
+        <canvas display_value="">436a3c7f1b56b210a655102b234bcb89</canvas>
+        <component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component>
+        <component_props>{"filterId":"1jettb427o8jm92k2skc","filterName":"Filter by Pilot or Crew","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"field":"job_role","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"job_role","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}}],"defaultSelectedItems":[],"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"876a3c7f1b56b210a655102b234bcb83","isDashboard":true,"isGroup":false,"value":[]}</component_props>
+        <h>5</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 09:29:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c1cd78331b1ab210a655102b234bcba7</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>par_dashboard_widget_c1cd78331b1ab210a655102b234bcba7</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 04:32:30</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>0</y>
+    </par_dashboard_widget>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</application>
+        <file_path/>
+        <instance_id>cd63322e2b34be90eafcfcd2ce91bfd8</instance_id>
+        <instance_name>cm2z</instance_name>
+        <name>par_dashboard_widget_c1cd78331b1ab210a655102b234bcba7</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget"><par_dashboard_widget action="INSERT_OR_UPDATE"><canvas display_value="">436a3c7f1b56b210a655102b234bcb89</canvas><component display_value="Filter">226449101138d0dff1abe0e1566c8b2a</component><component_props>{"filterId":"1jettb427o8jm92k2skc","filterName":"Filter by Pilot or Crew","filterComponentType":"multiselect","datasource":{"type":"table","payload":{"field":"job_role","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"job_role","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}}],"defaultSelectedItems":[],"defaultSelectedDateRange":{"range":""},"dateFilterView":"calendar-reldates","sort":"ASC","filterElementType":"pill","isShowSelectedValueInPill":true,"filterElementLayout":"vertical","enableClearFilter":true,"primaryActionLabel":"Apply","maxElements":500,"filterConfigurations":"@state.parFilters","cascadeScope":"876a3c7f1b56b210a655102b234bcb83","isDashboard":true,"isGroup":false,"value":[]}</component_props><h>5</h><name/><stored_component/><sys_class_name>par_dashboard_widget</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-14 09:29:29</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c1cd78331b1ab210a655102b234bcba7</sys_id><sys_mod_count>2</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package><sys_policy/><sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope><sys_update_name>par_dashboard_widget_c1cd78331b1ab210a655102b234bcba7</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-15 04:32:30</sys_updated_on><visualization/><w>48</w><widget_props/><x>0</x><y>0</y></par_dashboard_widget></record_update>]]></payload>
+        <payload_hash>1798177794</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>fac8d29f935e7e50ef5130fdfaba1083</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 04:32:30</sys_created_on>
+        <sys_id>2863c5801b2eba10a655102b234bcb7f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bbfed2db00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 04:32:30</sys_updated_on>
+        <type>PAR Dashboard Widget</type>
+        <update_guid>6463c5806e2eba10d0b0f4d84d7e6f7e</update_guid>
+        <update_guid_history>6463c5806e2eba10d0b0f4d84d7e6f7e:1798177794,f8ddb073431ab210b2fdb090c49ae318:-655197571,c5cd7833e71ab2107b44f867c0225fa9:1185554966</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">135449081b2eba10a655102b234bcb08</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 04:36:47</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_widget">par_dashboard_widget</sys_db_object>
+        <sys_id>412c0b612fe94a4cb36da7b044ed8810</sys_id>
+        <sys_metadata>c1cd78331b1ab210a655102b234bcba7</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope_delete display_value="">86e72843f0424624806fcfa87717a910</sys_scope_delete>
+        <sys_update_name>par_dashboard_widget_c1cd78331b1ab210a655102b234bcba7</sys_update_name>
+        <sys_update_version display_value="par_dashboard_widget_c1cd78331b1ab210a655102b234bcba7">2863c5801b2eba10a655102b234bcb7f</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 04:36:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

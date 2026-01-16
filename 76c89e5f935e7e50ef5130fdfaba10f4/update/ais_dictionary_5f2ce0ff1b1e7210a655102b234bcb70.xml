@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_dictionary">
+    <ais_dictionary action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <auto_refresh>24</auto_refresh>
+        <blocked_field/>
+        <case_sensitive>false</case_sensitive>
+        <data_source>x_snc_cm_medical_medical_profiles,x_snc_cm_medical_medical_certificate,x_snc_cm_medical_cx_medical_case</data_source>
+        <derived>true</derived>
+        <field/>
+        <label>CX Medical Case Search Profile  Default Spell Check Dictionary</label>
+        <last_derived>2026-01-15 08:15:19</last_derived>
+        <locale>en</locale>
+        <name>x_snc_cm_medical_cx_medical_case_search_profile_default_spell_check_dictionary</name>
+        <publish_id>96bf00c1-5f2d-4df3-a0ed-6fa351662b09</publish_id>
+        <punctuation_sensitive>false</punctuation_sensitive>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_dictionary</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 08:12:37</sys_created_on>
+        <sys_id>5f2ce0ff1b1e7210a655102b234bcb70</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>x_snc_cm_medical_cx_medical_case_search_profile_default_spell_check_dictionary</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>ais_dictionary_5f2ce0ff1b1e7210a655102b234bcb70</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 08:15:02</sys_updated_on>
+        <type>SPELLCHECK</type>
+    </ais_dictionary>
+</record_update>

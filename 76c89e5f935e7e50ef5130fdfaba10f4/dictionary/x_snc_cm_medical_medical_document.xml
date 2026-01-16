@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1455f02793d67290ef5130fdfaba10b0" label="Medical Document" max_length="40" name="x_snc_cm_medical_medical_document" text_index="true" type="collection">
+        <element label="Category" max_length="100" name="category" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Attachement" max_length="32" name="attachement" reference="sys_attachment" type="reference"/>
+        <element label="Sub-Category" max_length="100" name="sub_category" type="string"/>
+        <index name="index">
+            <element name="attachement"/>
+        </index>
+    </element>
+</database>

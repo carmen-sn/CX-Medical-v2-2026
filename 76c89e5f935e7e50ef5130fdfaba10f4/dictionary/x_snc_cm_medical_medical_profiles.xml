@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="62891a97939e7e50ef5130fdfaba10c0" label="Medical Profiles" max_length="40" name="x_snc_cm_medical_medical_profiles" text_index="true" type="collection">
+        <element label="Work Notes List" max_length="255" name="work_notes_list" type="journal_list"/>
+        <element label="Last Medical Exam Date" max_length="40" name="last_medical_exam_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pre-Employment" sequence="0" value="Pre-Employment"/>
+                <element inactive_on_update="false" label="Grounded" sequence="3" value="Grounded"/>
+                <element inactive_on_update="false" label="Active Employment" sequence="1" value="Active Employment"/>
+                <element inactive_on_update="false" label="Retired" sequence="4" value="Retired"/>
+                <element inactive_on_update="false" label="Medical Review" sequence="2" value="Medical Review"/>
+            </choice>
+        </element>
+        <element label="Comments" max_length="255" name="comments" type="journal_input"/>
+        <element default="70" label="Weight (kg)" max_length="38" name="weight_kg" type="decimal"/>
+        <element label="License Issue Date" max_length="40" name="license_issue_date" type="glide_date"/>
+        <element label="Known Conditions" max_length="40" name="known_conditions" reference="x_snc_cm_medical_medical_conditions" type="glide_list"/>
+        <element choice="1" default="Cathay Pacific" label="Airline" max_length="40" name="airline" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Air Hong Kong" sequence="2" value="Air Hong Kong"/>
+                <element inactive_on_update="false" label="Hong Kong Express" sequence="1" value="Hong Kong Express"/>
+                <element inactive_on_update="false" label="Cathay Pacific" sequence="0" value="Cathay Pacific"/>
+            </choice>
+        </element>
+        <element default="abc@email.com" label="Email" max_length="200" name="email" type="string"/>
+        <element formula="DIVIDE(weight_kg, POWER(height_cm,2))" label="BMI" max_length="40" name="bmi" read_only="true" type="decimal" virtual="true" virtual_type="formula"/>
+        <element default="180" label="Height (cm)" max_length="38" name="height_cm" type="decimal"/>
+        <element label="Comments List" max_length="255" name="comments_list" type="journal_list"/>
+        <element label="User" max_length="32" name="user" reference="sys_user" type="reference"/>
+        <element label="Work Notes" max_length="40" name="work_notes" type="journal_input"/>
+        <element label="License Expiry Date" max_length="40" name="license_expiry_date" type="glide_date"/>
+        <element choice="1" label="Medical Class" max_length="40" name="medical_class" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Crew" sequence="2" value="Crew"/>
+                <element inactive_on_update="false" label="Class 1" sequence="0" value="Class 1"/>
+                <element inactive_on_update="false" label="Class 2" sequence="1" value="Class 2"/>
+            </choice>
+        </element>
+        <element label="Last Name" max_length="200" name="last_name" type="string"/>
+        <element display="true" formula="CONCATENATE(CONCATENATE(first_name, &quot; &quot;),last_name)" label="Name" max_length="400" name="name" read_only="true" type="string" virtual="true" virtual_type="formula"/>
+        <element default="2000-01-01" label="DOB" max_length="255" name="dob" type="glide_date"/>
+        <element choice="1" default="Pilot" label="Job Role" max_length="40" name="job_role" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Pilot" sequence="0" value="Pilot"/>
+                <element inactive_on_update="false" label="Crew" sequence="1" value="Crew"/>
+            </choice>
+        </element>
+        <element label="HKCAD License Number" max_length="40" name="hkcad_license_number" type="string"/>
+        <element choice="1" default="Chinese" label="Nationality" max_length="40" name="nationality" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Singaporean" sequence="2" value="Singaporean"/>
+                <element inactive_on_update="false" label="British" sequence="4" value="British"/>
+                <element inactive_on_update="false" label="Chinese" sequence="0" value="Chinese"/>
+                <element inactive_on_update="false" label="Malaysian" sequence="3" value="Malaysian"/>
+                <element inactive_on_update="false" label="Canadian" sequence="1" value="Canadian"/>
+            </choice>
+        </element>
+        <element label="Next Medical Exam Date" max_length="40" name="next_medical_exam_date" type="glide_date"/>
+        <element label="First Name" max_length="200" name="first_name" type="string"/>
+        <element default="+852-1111-1111" label="Mobile Number" max_length="40" name="mobile_number" type="string"/>
+        <element label="License Effective Date" max_length="40" name="license_effective_date" type="glide_date"/>
+        <element choice="1" default="Male" label="Gender" max_length="40" name="gender" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Female" sequence="1" value="Female"/>
+                <element inactive_on_update="false" label="Male" sequence="0" value="Male"/>
+            </choice>
+        </element>
+        <element choice="1" default="Pending Checkup" label="Fitness Status" max_length="40" name="fitness_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Temporarily Unfit" sequence="2" value="Temporarily Unfit"/>
+                <element inactive_on_update="false" label="Fit with Restrictions" sequence="1" value="Fit with Restrictions"/>
+                <element inactive_on_update="false" label="Pending Checkup" sequence="4" value="Pending Checkup"/>
+                <element inactive_on_update="false" label="Fit" sequence="0" value="Fit"/>
+                <element inactive_on_update="false" label="Unfit" sequence="3" value="Unfit"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="user"/>
+        </index>
+    </element>
+</database>

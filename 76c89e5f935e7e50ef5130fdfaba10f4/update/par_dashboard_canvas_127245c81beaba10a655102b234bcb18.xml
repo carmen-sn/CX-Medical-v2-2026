@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="INSERT_OR_UPDATE">
+        <dashboard display_value="Cathay Medical Workspace">7a6af87f1b56b210a655102b234bcbcc</dashboard>
+        <dashboard_tab display_value="Calendar">527205c81beaba10a655102b234bcbf9</dashboard_tab>
+        <layout>[{"sys_id":"9a7245c81beaba10a655102b234bcb7b","x":0,"y":0,"w":43,"h":47,"component_id":"259e0221ff18a75c5f5f0fb28fa5d32f","component_props":"{\"table\":\"x_snc_cm_medical_cx_medical_case\",\"reportSource\":\"\",\"encodedQuery\":\"\",\"startDateField\":\"appointment\",\"endDateField\":\"appointment_end\",\"eventDisplayFields\":\"number,medical_profile,category,short_description\",\"componentTitle\":\"\",\"headingLevel\":2,\"hideDevSettings\":false,\"headingVariant\":false,\"followFilters\":true,\"showFilterOverview\":true,\"showDescription\":true,\"componentDescription\":\"\",\"viewType\":\"MONTH\",\"eventColor\":\"\",\"filterConfigurations\":\"@state.parFilters\"}","can_edit":true}]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 04:28:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>127245c81beaba10a655102b234bcb18</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>par_dashboard_canvas_127245c81beaba10a655102b234bcb18</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:21:25</sys_updated_on>
+    </par_dashboard_canvas>
+</record_update>

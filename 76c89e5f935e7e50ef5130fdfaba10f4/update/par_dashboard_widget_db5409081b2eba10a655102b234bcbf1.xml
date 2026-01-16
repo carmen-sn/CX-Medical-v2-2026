@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">436a3c7f1b56b210a655102b234bcb89</canvas>
+        <component display_value="Filter Group">ba8b5fa922351c2027c524c91a134bf2</component>
+        <component_props>{"groupConfiguration":{"filterId":"group-mkeyee3n","showLabel":true,"label":"Filters","layout":"horizontal","spacing":"s","showSelectedValuesInPill":true,"showBorder":true,"showRoundCorners":false,"bare":false,"showApply":true,"showClear":true,"showReset":false,"combineActions":false,"showSeparator":true,"filterMaxWidth":300,"cascadeScope":"group-mkeyee3n","filters":[{"filterName":"Pilot or Crew","filterId":"mkeyee3n","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"multiselect","updated":"1768451650798","datasource":{"type":"table","payload":{"field":"job_role","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"job_role","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}}]},{"filterName":"Case Category","filterId":"mkeyey1x","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"multiselect","updated":"1768451713882","datasource":{"type":"table","payload":{"field":"category","table":"x_snc_cm_medical_cx_medical_case","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"category","table":"x_snc_cm_medical_cx_medical_case","primaryKey":"sys_id"}}]},{"filterName":"Profile Fitness Status","filterId":"mkeyhzum","dateFilterView":"calendar-reldates","defaultSelectedDateRange":{"range":""},"defaultSelectedItems":[],"filterConfigurations":[],"filterComponentType":"multiselect","updated":"1768451773574","datasource":{"type":"table","payload":{"field":"fitness_status","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"fitness_status","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}}]}],"isDashboard":false,"key":1768451773574},"filterConfigurations":"@state.parFilters","isDashboard":true,"filterComponentType":"multiselect","showReset":false,"filterId":"1jevurft9jd9iqa769bk","filterName":"Profile Fitness Status","datasource":{"type":"table","payload":{"field":"fitness_status","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}},"targets":[{"type":"table","payload":{"field":"fitness_status","table":"x_snc_cm_medical_medical_profiles","primaryKey":"sys_id"}}]}</component_props>
+        <h>6</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 04:36:47</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>db5409081b2eba10a655102b234bcbf1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>par_dashboard_widget_db5409081b2eba10a655102b234bcbf1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 04:36:47</sys_updated_on>
+        <visualization/>
+        <w>48</w>
+        <widget_props/>
+        <x>0</x>
+        <y>5</y>
+    </par_dashboard_widget>
+</record_update>

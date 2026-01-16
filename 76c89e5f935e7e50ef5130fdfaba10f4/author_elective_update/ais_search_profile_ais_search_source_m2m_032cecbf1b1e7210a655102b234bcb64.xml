@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m">
+    <ais_search_profile_ais_search_source_m2m action="DELETE">
+        <exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results>
+        <exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results>
+        <exclude_in_regular_search>false</exclude_in_regular_search>
+        <profile display_value="CX Medical Case Search Profile ">82ab6cbb1b1e7210a655102b234bcbd4</profile>
+        <search_source display_value="">8acba8fb1b1e7210a655102b234bcb50</search_source>
+        <sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 08:12:37</sys_created_on>
+        <sys_id>032cecbf1b1e7210a655102b234bcb64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CX Medical Case Search Profile .</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_032cecbf1b1e7210a655102b234bcb64</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 08:12:37</sys_updated_on>
+    </ais_search_profile_ais_search_source_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</application>
+        <file_path/>
+        <instance_id>cd63322e2b34be90eafcfcd2ce91bfd8</instance_id>
+        <instance_name>cm2z</instance_name>
+        <name>ais_search_profile_ais_search_source_m2m_032cecbf1b1e7210a655102b234bcb64</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile_ais_search_source_m2m"><ais_search_profile_ais_search_source_m2m action="INSERT_OR_UPDATE"><exclude_attachments_in_now_assist_genius_results>false</exclude_attachments_in_now_assist_genius_results><exclude_in_now_assist_genius_results>false</exclude_in_now_assist_genius_results><exclude_in_regular_search>false</exclude_in_regular_search><profile display_value="CX Medical Case Search Profile ">82ab6cbb1b1e7210a655102b234bcbd4</profile><search_source display_value="">8acba8fb1b1e7210a655102b234bcb50</search_source><sys_class_name>ais_search_profile_ais_search_source_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-14 08:12:37</sys_created_on><sys_id>032cecbf1b1e7210a655102b234bcb64</sys_id><sys_mod_count>0</sys_mod_count><sys_name>CX Medical Case Search Profile .</sys_name><sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package><sys_policy/><sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope><sys_update_name>ais_search_profile_ais_search_source_m2m_032cecbf1b1e7210a655102b234bcb64</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-14 08:12:37</sys_updated_on></ais_search_profile_ais_search_source_m2m></record_update>]]></payload>
+        <payload_hash>1646217675</payload_hash>
+        <record_name>CX Medical Case Search Profile .</record_name>
+        <reverted_from/>
+        <source>fac8d29f935e7e50ef5130fdfaba1083</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 08:12:38</sys_created_on>
+        <sys_id>972ce0ff1b1e7210a655102b234bcbbc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bbb9059630000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 08:12:38</sys_updated_on>
+        <type>AI Search Search Profile Search Source M</type>
+        <update_guid>172ce0ffa61e7210a06a7d50b5a066bb</update_guid>
+        <update_guid_history>172ce0ffa61e7210a06a7d50b5a066bb:1646217675</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="CX Medical Case Search Profile .">325c60731b5e7210a655102b234bcbde</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 08:13:25</sys_created_on>
+        <sys_db_object display_value="" name="ais_search_profile_ais_search_source_m2m">ais_search_profile_ais_search_source_m2m</sys_db_object>
+        <sys_id>039295ad6a5345c081109cc5d9eccc90</sys_id>
+        <sys_metadata>032cecbf1b1e7210a655102b234bcb64</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CX Medical Case Search Profile .</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope_delete display_value="">86e72843f0424624806fcfa87717a910</sys_scope_delete>
+        <sys_update_name>ais_search_profile_ais_search_source_m2m_032cecbf1b1e7210a655102b234bcb64</sys_update_name>
+        <sys_update_version display_value="ais_search_profile_ais_search_source_m2m_032cecbf1b1e7210a655102b234bcb64">972ce0ff1b1e7210a655102b234bcbbc</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 08:13:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

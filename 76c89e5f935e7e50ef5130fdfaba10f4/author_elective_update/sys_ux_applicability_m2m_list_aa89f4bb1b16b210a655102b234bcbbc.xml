@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list">
+    <sys_ux_applicability_m2m_list action="DELETE">
+        <active>true</active>
+        <applicability display_value="Audience for app cxmed">9e89b4bb1b16b210a655102b234bcb45</applicability>
+        <list display_value="All">a689f4bb1b16b210a655102b234bcbb8</list>
+        <order>100</order>
+        <sys_class_name>sys_ux_applicability_m2m_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 09:11:01</sys_created_on>
+        <sys_id>aa89f4bb1b16b210a655102b234bcbbc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>sys_ux_applicability_m2m_list_aa89f4bb1b16b210a655102b234bcbbc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 09:11:01</sys_updated_on>
+    </sys_ux_applicability_m2m_list>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</application>
+        <file_path/>
+        <instance_id>cd63322e2b34be90eafcfcd2ce91bfd8</instance_id>
+        <instance_name>cm2z</instance_name>
+        <name>sys_ux_applicability_m2m_list_aa89f4bb1b16b210a655102b234bcbbc</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_applicability_m2m_list"><sys_ux_applicability_m2m_list action="INSERT_OR_UPDATE"><active>true</active><applicability display_value="Audience for app cxmed">9e89b4bb1b16b210a655102b234bcb45</applicability><list display_value="All">a689f4bb1b16b210a655102b234bcbb8</list><order>100</order><sys_class_name>sys_ux_applicability_m2m_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-14 09:11:01</sys_created_on><sys_id>aa89f4bb1b16b210a655102b234bcbbc</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package><sys_policy/><sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope><sys_update_name>sys_ux_applicability_m2m_list_aa89f4bb1b16b210a655102b234bcbbc</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-14 09:11:01</sys_updated_on></sys_ux_applicability_m2m_list></record_update>]]></payload>
+        <payload_hash>-1037797055</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>fac8d29f935e7e50ef5130fdfaba1083</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 09:11:01</sys_created_on>
+        <sys_id>6a89f4bb1b16b210a655102b234bcbbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bbbc5cee60000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 09:11:01</sys_updated_on>
+        <type>List Applicability</type>
+        <update_guid>e689f4bbb316b2101dc361513f5f10be</update_guid>
+        <update_guid_history>e689f4bbb316b2101dc361513f5f10be:-1037797055</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 14:19:33</sys_created_on>
+        <sys_db_object display_value="" name="sys_ux_applicability_m2m_list">sys_ux_applicability_m2m_list</sys_db_object>
+        <sys_id>49689d71ce8348519e0b2eb09a927f21</sys_id>
+        <sys_metadata>aa89f4bb1b16b210a655102b234bcbbc</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope_delete display_value="">86e72843f0424624806fcfa87717a910</sys_scope_delete>
+        <sys_update_name>sys_ux_applicability_m2m_list_aa89f4bb1b16b210a655102b234bcbbc</sys_update_name>
+        <sys_update_version display_value="sys_ux_applicability_m2m_list_aa89f4bb1b16b210a655102b234bcbbc">6a89f4bb1b16b210a655102b234bcbbf</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 14:19:33</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

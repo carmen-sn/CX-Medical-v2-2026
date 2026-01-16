@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>appointment</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Appointment End = 1h + appointment</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Get appointment start value (ISO string)
+    var startValue = g_form.getValue('appointment');
+    if (!startValue) {
+        return;
+    }
+
+    // Convert to JavaScript Date
+    var startDate = new Date(startValue);
+
+    // Add 1 hour (60 minutes × 60 seconds × 1000 ms)
+    startDate.setTime(startDate.getTime() + (60 * 60 * 1000));
+
+    // Convert back to ServiceNow format yyyy-MM-dd HH:mm:ss
+    var endValue =
+        startDate.getFullYear() + '-' +
+        pad(startDate.getMonth() + 1) + '-' +
+        pad(startDate.getDate()) + ' ' +
+        pad(startDate.getHours()) + ':' +
+        pad(startDate.getMinutes()) + ':' +
+        pad(startDate.getSeconds());
+
+    // Set appointment_end
+    g_form.setValue('appointment_end', endValue);
+}
+
+// Helper to pad numbers
+function pad(n) {
+    return n < 10 ? '0' + n : n;
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 11:54:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>095e99ff1bdaf210a655102b234bcb05</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Appointment End = 1h + appointment</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>sys_script_client_095e99ff1bdaf210a655102b234bcb05</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 12:42:55</sys_updated_on>
+        <table>x_snc_cm_medical_cx_medical_case</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_snc_cm_medical_medical_profiles" version="2" view="workspace-cx-medical-workspace-0">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>1d6af07f1b56b210a655102b234bcbd3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>name</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>996af07f1b56b210a655102b234bcbd4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>status</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>116af07f1b56b210a655102b234bcbd5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>airline</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>956af07f1b56b210a655102b234bcbd5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>job_role</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>1d6af07f1b56b210a655102b234bcbd5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>fitness_status</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>916af07f1b56b210a655102b234bcbd6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>hkcad_license_number</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>196af07f1b56b210a655102b234bcbd6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>medical_class</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>9d6af07f1b56b210a655102b234bcbd6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>license_expiry_date</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>156af07f1b56b210a655102b234bcbd7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>next_medical_exam_date</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>996af07f1b56b210a655102b234bcbd7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>known_conditions</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>10</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>116af07f1b56b210a655102b234bcbd8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>user</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>11</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>956af07f1b56b210a655102b234bcbd8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>weight_kg</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>12</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>1d6af07f1b56b210a655102b234bcbd8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>height_cm</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>13</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>916af07f1b56b210a655102b234bcbd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>dob</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>14</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>196af07f1b56b210a655102b234bcbd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>email</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>15</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>9d6af07f1b56b210a655102b234bcbd9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>gender</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>16</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>156af07f1b56b210a655102b234bcbda</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>mobile_number</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>17</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>996af07f1b56b210a655102b234bcbda</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>nationality</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>18</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>116af07f1b56b210a655102b234bcbdb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_on</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>19</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>d96a347f1b56b210a655102b234bcb00</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_updated_by</element>
+            <list_id display_value="x_snc_cm_medical_medical_profiles" element="NULL" name="x_snc_cm_medical_medical_profiles" parent="NULL" relationship="NULL" sys_domain="global" view="248970bb0d16b21058a6ea9961e15801">d96af07f1b56b210a655102b234bcbd1</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>20</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_id>516a347f1b56b210a655102b234bcb01</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_snc_cm_medical_medical_profiles</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-14 09:14:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d96af07f1b56b210a655102b234bcbd1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_cm_medical_medical_profiles</sys_name>
+            <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+            <sys_update_name>sys_ui_list_x_snc_cm_medical_medical_profiles_workspace-cx-medical-workspace-0</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-14 09:14:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace CX Medical Workspace 0" name="workspace-cx-medical-workspace-0">248970bb0d16b21058a6ea9961e15801</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

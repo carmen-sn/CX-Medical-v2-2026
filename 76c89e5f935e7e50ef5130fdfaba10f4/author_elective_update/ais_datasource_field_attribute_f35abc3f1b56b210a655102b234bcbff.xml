@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute">
+    <ais_datasource_field_attribute action="DELETE">
+        <attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute>
+        <datasource display_value="CX Medical Case">ed49ab2b939a7690ef5130fdfaba1074</datasource>
+        <field>number</field>
+        <source>x_snc_cm_medical_cx_medical_case</source>
+        <sys_class_name>ais_datasource_field_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 09:14:40</sys_created_on>
+        <sys_id>f35abc3f1b56b210a655102b234bcbff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_cm_medical_cx_medical_case.number</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>ais_datasource_field_attribute_f35abc3f1b56b210a655102b234bcbff</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 09:14:40</sys_updated_on>
+        <value>title</value>
+    </ais_datasource_field_attribute>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</application>
+        <file_path/>
+        <instance_id>cd63322e2b34be90eafcfcd2ce91bfd8</instance_id>
+        <instance_name>cm2z</instance_name>
+        <name>ais_datasource_field_attribute_f35abc3f1b56b210a655102b234bcbff</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute"><ais_datasource_field_attribute action="INSERT_OR_UPDATE"><attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute><datasource display_value="CX Medical Case">ed49ab2b939a7690ef5130fdfaba1074</datasource><field>number</field><source>x_snc_cm_medical_cx_medical_case</source><sys_class_name>ais_datasource_field_attribute</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-14 09:14:40</sys_created_on><sys_id>f35abc3f1b56b210a655102b234bcbff</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_snc_cm_medical_cx_medical_case.number</sys_name><sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package><sys_policy/><sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope><sys_update_name>ais_datasource_field_attribute_f35abc3f1b56b210a655102b234bcbff</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-14 09:14:40</sys_updated_on><value>title</value></ais_datasource_field_attribute></record_update>]]></payload>
+        <payload_hash>311859624</payload_hash>
+        <record_name>x_snc_cm_medical_cx_medical_case.number</record_name>
+        <reverted_from/>
+        <source>fac8d29f935e7e50ef5130fdfaba1083</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 09:14:40</sys_created_on>
+        <sys_id>846afc3f1b56b210a655102b234bcb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bbbc924c30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 09:14:40</sys_updated_on>
+        <type>AI Search Indexed Source Field Attribute</type>
+        <update_guid>046afc3f3f56b210f581c5d586251520</update_guid>
+        <update_guid_history>046afc3f3f56b210f581c5d586251520:311859624</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_snc_cm_medical_cx_medical_case.number">5a76a4481bae7a10a655102b234bcb95</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 02:26:12</sys_created_on>
+        <sys_db_object display_value="" name="ais_datasource_field_attribute">ais_datasource_field_attribute</sys_db_object>
+        <sys_id>337477d9d9554a589585a9052d373440</sys_id>
+        <sys_metadata>f35abc3f1b56b210a655102b234bcbff</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_cm_medical_cx_medical_case.number</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope_delete display_value="">86e72843f0424624806fcfa87717a910</sys_scope_delete>
+        <sys_update_name>ais_datasource_field_attribute_f35abc3f1b56b210a655102b234bcbff</sys_update_name>
+        <sys_update_version display_value="ais_datasource_field_attribute_f35abc3f1b56b210a655102b234bcbff">846afc3f1b56b210a655102b234bcb21</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 02:26:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

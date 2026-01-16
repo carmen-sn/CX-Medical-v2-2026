@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="999062939352be50ef5130fdfaba1015" label="Medical Conditions" max_length="40" name="x_snc_cm_medical_medical_conditions" text_index="true" type="collection">
+        <element display="true" label="Speciality" max_length="200" name="medical_condition" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+    </element>
+</database>

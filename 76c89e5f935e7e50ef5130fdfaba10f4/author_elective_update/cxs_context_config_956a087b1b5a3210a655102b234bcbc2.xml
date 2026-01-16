@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="cxs_context_config">
+    <cxs_context_config action="DELETE">
+        <active>true</active>
+        <cxs_searcher_config/>
+        <default_config>true</default_config>
+        <default_searcher_resource>all</default_searcher_resource>
+        <name>CM Medical Search</name>
+        <search_on_tab>true</search_on_tab>
+        <searcher_text>Default Sources</searcher_text>
+        <short_description/>
+        <sys_class_name>cxs_context_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 05:45:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>956a087b1b5a3210a655102b234bcbc2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CM Medical Search</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>cxs_context_config_956a087b1b5a3210a655102b234bcbc2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 05:45:42</sys_updated_on>
+        <wildcard_search_active>true</wildcard_search_active>
+    </cxs_context_config>
+    <sys_translated_text action="DELETE" query="documentkey=956a087b1b5a3210a655102b234bcbc2"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</application>
+        <file_path/>
+        <instance_id>cd63322e2b34be90eafcfcd2ce91bfd8</instance_id>
+        <instance_name>cm2z</instance_name>
+        <name>cxs_context_config_956a087b1b5a3210a655102b234bcbc2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="cxs_context_config"><cxs_context_config action="INSERT_OR_UPDATE"><active>true</active><cxs_searcher_config/><default_config>true</default_config><default_searcher_resource>all</default_searcher_resource><name>CM Medical Search</name><search_on_tab>true</search_on_tab><searcher_text>Default Sources</searcher_text><short_description/><sys_class_name>cxs_context_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-14 05:45:42</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>956a087b1b5a3210a655102b234bcbc2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>CM Medical Search</sys_name><sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package><sys_policy/><sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope><sys_update_name>cxs_context_config_956a087b1b5a3210a655102b234bcbc2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-14 05:45:42</sys_updated_on><wildcard_search_active>true</wildcard_search_active></cxs_context_config><sys_translated_text action="delete_multiple" query="documentkey=956a087b1b5a3210a655102b234bcbc2"/></record_update>]]></payload>
+        <payload_hash>-1616104606</payload_hash>
+        <record_name>CM Medical Search</record_name>
+        <reverted_from/>
+        <source>fac8d29f935e7e50ef5130fdfaba1083</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 05:45:42</sys_created_on>
+        <sys_id>8b8ac0fb1b5a3210a655102b234bcb20</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19bbb09d6bc0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 05:45:42</sys_updated_on>
+        <type>Search Context</type>
+        <update_guid>8b8ac0fbef5a3210dbd1cbf2fe9c7a06</update_guid>
+        <update_guid_history>8b8ac0fbef5a3210dbd1cbf2fe9c7a06:-1616104606</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="CM Medical Search">afcb8c371b9a3210a655102b234bcb45</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-14 05:51:12</sys_created_on>
+        <sys_db_object display_value="" name="cxs_context_config">cxs_context_config</sys_db_object>
+        <sys_id>948e33da7ce545799bf6b1741a2ae271</sys_id>
+        <sys_metadata>956a087b1b5a3210a655102b234bcbc2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CM Medical Search</sys_name>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope_delete display_value="">86e72843f0424624806fcfa87717a910</sys_scope_delete>
+        <sys_update_name>cxs_context_config_956a087b1b5a3210a655102b234bcbc2</sys_update_name>
+        <sys_update_version display_value="cxs_context_config_956a087b1b5a3210a655102b234bcbc2">8b8ac0fb1b5a3210a655102b234bcb20</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-14 05:51:12</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

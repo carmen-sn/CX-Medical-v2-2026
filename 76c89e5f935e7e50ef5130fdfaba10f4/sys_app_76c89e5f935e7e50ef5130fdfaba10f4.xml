@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
+    <sys_app action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <can_edit_in_studio>true</can_edit_in_studio>
+        <enforce_license>none</enforce_license>
+        <guided_setup_guid/>
+        <hide_on_ui>false</hide_on_ui>
+        <ide_created>AES</ide_created>
+        <installed_as_dependency>false</installed_as_dependency>
+        <js_level>es_latest</js_level>
+        <licensable>true</licensable>
+        <license/>
+        <license_category>none</license_category>
+        <license_definition/>
+        <license_model>none</license_model>
+        <logo>e3e85edf935e7e50ef5130fdfaba1034</logo>
+        <menu/>
+        <name>CM Medical </name>
+        <package_json/>
+        <private>false</private>
+        <restrict_table_access>false</restrict_table_access>
+        <runtime_access_tracking>permissive</runtime_access_tracking>
+        <scope>x_snc_cm_medical</scope>
+        <scoped_administration>false</scoped_administration>
+        <short_description/>
+        <source>x_snc_cm_medical</source>
+        <store_correlation_id/>
+        <store_url/>
+        <subscription_entitlement/>
+        <sys_class_name>sys_app</sys_class_name>
+        <sys_code/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-13 02:50:14</sys_created_on>
+        <sys_id>76c89e5f935e7e50ef5130fdfaba10f4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-13 02:50:59</sys_updated_on>
+        <template/>
+        <trackable>true</trackable>
+        <uninstall_blocked>false</uninstall_blocked>
+        <user_role/>
+        <vendor/>
+        <vendor_prefix/>
+        <version>1.0.0</version>
+    </sys_app>
+    <sys_translated_text action="delete_multiple" query="documentkey=76c89e5f935e7e50ef5130fdfaba10f4"/>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <encryption_context/>
+        <file_name>Medical-logo.png</file_name>
+        <hash>4765b300f3eb9d608f9f5b3d86f8671cb3be1303bacc452a992a8807266f3636</hash>
+        <image_height>225</image_height>
+        <image_width>225</image_width>
+        <size_bytes>3051</size_bytes>
+        <size_compressed>3057</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-13 02:50:50</sys_created_on>
+        <sys_id>e3e85edf935e7e50ef5130fdfaba1034</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-13 02:50:59</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>76c89e5f935e7e50ef5130fdfaba10f4</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="Medical-logo.png" sys_id="e3e85edf935e7e50ef5130fdfaba1034">e3e85edf935e7e50ef5130fdfaba1034</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-13 02:50:50</sys_created_on>
+        <sys_id>27e85edf935e7e50ef5130fdfaba1034</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>4064</length>
+        <position>1</position>
+        <sys_attachment display_value="Medical-logo.png" sys_id="e3e85edf935e7e50ef5130fdfaba1034">e3e85edf935e7e50ef5130fdfaba1034</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-13 02:50:50</sys_created_on>
+        <sys_id>6be85edf935e7e50ef5130fdfaba1034</sys_id>
+    </sys_attachment_doc>
+</record_update>

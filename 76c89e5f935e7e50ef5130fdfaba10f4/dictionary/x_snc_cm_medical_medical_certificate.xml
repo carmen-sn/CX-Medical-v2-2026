@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a851342f93567290ef5130fdfaba102a" label="Medical Certificate" max_length="40" name="x_snc_cm_medical_medical_certificate" text_index="true" type="collection">
+        <element label="Effective Date" max_length="40" name="effective_date" type="glide_date"/>
+        <element default="HKCAD" label="Issuing Authority" max_length="40" name="issuing_authority" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" display="true" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <element label="Expiry Date" max_length="40" name="expiry_date" type="glide_date"/>
+        <element label="Medical Profile" max_length="32" name="medical_profile" reference="x_snc_cm_medical_medical_profiles" type="reference"/>
+        <element label="Issue Date" max_length="40" name="issue_date" type="glide_date"/>
+        <element label="License Number" max_length="40" name="certification_number" type="string"/>
+        <element label="Certification Type" max_length="40" name="certification_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Class 2" sequence="0" value="Class 2"/>
+                <element inactive_on_update="false" label="Crew" sequence="1" value="Crew"/>
+                <element inactive_on_update="false" label="Class 1" sequence="2" value="Class 1"/>
+            </choice>
+        </element>
+        <element label="Medical Case" max_length="32" name="medical_case" reference="x_snc_cm_medical_cx_medical_case" type="reference"/>
+        <index name="index">
+            <element name="medical_case"/>
+        </index>
+        <index name="index2">
+            <element name="medical_profile"/>
+        </index>
+    </element>
+</database>

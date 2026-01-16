@@ -1,0 +1,885 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,timeFromCreateToActivate=6863000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name>FlowTemplate_Empty</copied_from_name>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority/>
+        <generation_source/>
+        <internal_name>attach_hkcad_form_to_certification_case</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛CX Medical Case Record","reference":"x_snc_cm_medical_cx_medical_case","reference_display":"CX Medical Case","type":"reference","base_type":"reference","usedInstances":{"07d1e647-4c48-4ce9-a2af-88264bc0a4c1":["target_record"],"509f1572-5287-42db-93a4-54e280566a21":["record"]},"attributes":{}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛CX Medical Case Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_snc_cm_medical_cx_medical_case","column_name":"number","usedInstances":{"509f1572-5287-42db-93a4-54e280566a21":["ah_subject",null]}},{"name":"Created_1.current.medical_profile.name","label":"Trigger - Record Created➛CX Medical Case Record➛Medical Profile➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_snc_cm_medical_medical_profiles","column_name":"name","usedInstances":{"509f1572-5287-42db-93a4-54e280566a21":[null]}},{"name":"Created_1.current.category","label":"Trigger - Record Created➛CX Medical Case Record➛Category","reference":"","reference_display":"Category","type":"choice","base_type":"choice","parent_table_name":"x_snc_cm_medical_cx_medical_case","column_name":"category","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Pre-Employment Certification","used":false,"image":"","reference":false,"rawLabel":"Pre-Employment Certification","selected":false,"missing":false,"value":"Pre-Employment Certification","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Certification Renewal","used":false,"image":"","reference":false,"rawLabel":"Certification Renewal","selected":false,"missing":false,"value":"Certification Renewal","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Routine","used":false,"image":"","reference":false,"rawLabel":"Routine","selected":false,"missing":false,"value":"Routine","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Specialist","used":false,"image":"","reference":false,"rawLabel":"Specialist","selected":false,"missing":false,"value":"Specialist","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Others","used":false,"image":"","reference":false,"rawLabel":"Others","selected":false,"missing":false,"value":"Others","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Incident Related","used":false,"image":"","reference":false,"rawLabel":"Incident Related","selected":false,"missing":false,"value":"Incident Related","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Internal Clearance","used":false,"image":"","reference":false,"rawLabel":"Internal Clearance","selected":false,"missing":false,"value":"Internal Clearance","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Medical Clearance","used":false,"image":"","reference":false,"rawLabel":"Medical Clearance","selected":false,"missing":false,"value":"Medical Clearance","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}}],"usedInstances":{"509f1572-5287-42db-93a4-54e280566a21":[null]}}]</label_cache>
+        <master_snapshot>2962b08c93eeba10ef5130fdfaba1072</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Attach HKCAD form to Certification Case</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>f9eb0d8093aafa10ef5130fdfaba1015</remote_trigger_id>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:15:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b1b1784893eeba10ef5130fdfaba105d</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_name>Attach HKCAD form to Certification Case</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name>sys_hub_flow_b1b1784893eeba10ef5130fdfaba105d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>c6eb4d8093aafa10ef5130fdfaba100f</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_snc_cm_medical_cx_medical_case">categoryINPre-Employment Certification,Certification Renewal<item display_value="Pre-Employment Certification,Certification Renewal" endquery="false" field="category" goto="false" newquery="false" operator="IN" or="false" value="Pre-Employment Certification,Certification Renewal"/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f9eb0d8093aafa10ef5130fdfaba1015</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <table>x_snc_cm_medical_cx_medical_case</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>b1b1784893eeba10ef5130fdfaba105d</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:44</sys_created_on>
+        <sys_id>31eb0d8093aafa10ef5130fdfaba1017</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <trigger display_value="">f9eb0d8093aafa10ef5130fdfaba1015</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT IN31eb0d8093aafa10ef5130fdfaba1017"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT IN7db1784893eeba10ef5130fdfaba1061"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b1b1784893eeba10ef5130fdfaba105d</id>
+        <name>Attach HKCAD form to Certification Case</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:15:19</sys_created_on>
+        <sys_id>7db1784893eeba10ef5130fdfaba1061</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:15:19</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7db1784893eeba10ef5130fdfaba1061"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT IN20f1bc8893eeba10ef5130fdfaba10c6,a4f1bc8893eeba10ef5130fdfaba104d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attach HKCAD form to Certification Case">b1b1784893eeba10ef5130fdfaba105d</model>
+        <model_id>b1b1784893eeba10ef5130fdfaba105d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b1b1784893eeba10ef5130fdfaba105d</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:16:19</sys_created_on>
+        <sys_id>20f1bc8893eeba10ef5130fdfaba10c6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:18:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=20f1bc8893eeba10ef5130fdfaba10c6"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attach HKCAD form to Certification Case">b1b1784893eeba10ef5130fdfaba105d</model>
+        <model_id>b1b1784893eeba10ef5130fdfaba105d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b1b1784893eeba10ef5130fdfaba105d</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:16:19</sys_created_on>
+        <sys_id>a4f1bc8893eeba10ef5130fdfaba104d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:18:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a4f1bc8893eeba10ef5130fdfaba104d"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT IN98f1708093eeba10ef5130fdfaba1090"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Attach HKCAD form to Certification Case">b1b1784893eeba10ef5130fdfaba105d</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:16:19</sys_created_on>
+        <sys_id>98f1708093eeba10ef5130fdfaba1090</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:42</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediRGygeU0rcZ2tFWmmlXlNldqaoix7kGaxOHTZy0zKj/fa/zASEJFEo6S1+qxnbuPT4591yb+5+6T1zw9Qt9Slwf9J7OhYRIEH+6XAAOSzXsCBKouYAIj8gwWuoXMkqgp7MoDKYQLHwicTEjfoyDYeRBpF+YPT0lfgJ3y/jaw0j4fhamiKkX0/j85MSCOjRwAvA4Jb5Dn9b/klgt9XiMSZZ/Fm+M/9a+5Qu0cb6AzrnvRSD0i/uHnr4gEaaSCsbP2hRXWCijZGSBQW3TtizDsM77pntmu6bl2QQMAwPWealhly30rDcOTxKEB96KkwZzERDvVvjL1Yo5Ep+zFJCnmP/A6OeGWscAsVPI51aPTsFIPkznIadwu5A8FPlIjjOfDP0kEDc5fsUlMJL4suQSR5IY48FCQVYgCkTsbh4+TsqEX7jIdldM+iGSv3oiUkbcTSTEinDGfaTeybmJwyTK0E+uxreTS+evT9Px71cTZ3J1N51cj6dXl/pzti/n30RFzBEWWJx8O88rAXzh4KsPKJLARTQ9PaYRX8hPVPK0VOBzb63qcSg8nrHSUDYtp+JNZZe73yVtw9gqblrJWAqcYowZBr+++SOCj1cYNFwGuD1tDJHkDHWsXuhtPGkTEPCIjByq7bMzQjwgW7Ttsoq2q+y0wJctRFUZ2KXyYmQfmfcN438SemFir9V5EHrgX67D6Tg5m6HyuVgkUrH1SISMHRk6xPOcCo9qKWJ6Sfj53prqf1n3USIwhLP6Qk31Z0SuGP3KY9zAPdZuyVYWEufZ1yLkJBFaiJ8S/2g0iSKl39IN2XVAZgXH7A58oLIiC/Y9rj5943HMxayCepU0Y6WRc5UO5aWVW8pzx0cmf+iy9JukpzUya23s4No2TcZcYJYxVJVtGrbLTGNoDAjzbMOgVqW2m2C2opQ1SbxJjR9W4XEmRn8P6dUpLsAb1WrYS0bppgZLEpRECiMZdwPN7AiapaDVDNE+yBFXssyHLzfVuWtrHZ8YiJcSfMPb1xjVgj0ckPnhI5rxK9zPJfSfWRQmwqvbkYqpcaGtV2i/Ffx96NAJWRjBbgCbK07JA9e0l8IlYtmB+9nMdEfQBwNNz0a/cwejkUuJxdjwbAiWWXO/NYxWbO/C9V5QW9om120O2CqctE1vB3jfEQAbPngwwOMdsBBmq//lc+/D6R7nIByEGjm+8rKG4c187kE51221N1Kn6/o+tuLZ+YgOzOGQDvEegxXP+uASs28NyGh4Zp8PahXfgLILpmxh5pfcbuJlnAHZ4gbf86nTutK/pWxjkFK1o8O7tMBzbPYOyZNUOqX6LFpmKmGk3YTi4/V6nXYH2ACzK25X7XofFOrDam8Lww3lvHFewNSfcXwjtTpnbmHl5K5UNZGkm3s9+koF/fPBiNntFsNGbRazBrMd5skfL/askHRrrbWdM/YVfNpaN1sPBq+QcE0m1RPDjiNNV6SYnZNivR0p9tHHqLIWt94jXwP2HbWw7FxxTB9TOcEJWdW8L0MNJzRMonGmFb8tgqe5S03OASn18byMCTWV/VjXrnaRJpSVgn8tkPwE3uhmOKwVB6jTa1Q1KXR7AwZvSAYDe8t5eFS/AbcBegHvybetg6sibSuynb3rsLj1mK3dqyLZTUXs2Zc63XV7czpu163t6aVdH994dt3fW1CcaEt5+A/Ov5RKiB8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT IN7c52f04c93eeba10ef5130fdfaba101f,bc1b0d0c936afa10ef5130fdfaba106d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Copy Attachment">30fe6cdb0f973300dfd3694e68767e5a</action_type>
+        <action_type_parent display_value="Copy Attachment">95849c2a9353130079b5925cf67ffb91</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>30fe6cdb0f973300dfd3694e68767e5a</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attach HKCAD form to Certification Case">b1b1784893eeba10ef5130fdfaba105d</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:17:58</sys_created_on>
+        <sys_id>7c52f04c93eeba10ef5130fdfaba101f</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:11:15</sys_updated_on>
+        <ui_id>07d1e647-4c48-4ce9-a2af-88264bc0a4c1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/82V227iMBCGXwX5OkWBQFK4Q6BqV7ttpbaqVqqqyLHHYMk5rOO0sIh333ESSIDSg9TVVtyQmbH9zz/+koc1kZyMiWACfMYjV4wCz3NdLrjnjwbgnwd+AENKHJLQGLCSGkPZIobEhBpYqjmmnqgqbK43BJ+7AzbyoB/Rngti2PNcwQW1T30fS7nMM0VX9/WKbz+mk9nZbDrpDb0zkeq4m3GBZWwhFdeQkPHDo0MyqvFwA5qM1wep96pXNAKFpbdpoRl0JrsuOjfbLl5p0Kwym9IgAE9mUId+1pvetOK4wOrsOQSWBhIOKFBQlYNDYppwalK9ImOjCwxooPw6UatdxUImBvcjtnaZyz94qNd3WueOSb7Kw0YiaSXD2lssmrQLxIwaeosnMlNoqLZni1QyyCsPOQhaKDNtx6qC68zINKmWGBqp7epUFXFyVflFdhtsh4qRIkc5kNn+bUd1e+J2kT7vzLqQSWlVnVQpo6pVClSzxYUEVU5YKgjLATl2QFpGhbFS16SQd8fDqYIvjQcUlKONaZbJZB5mOn2SpQzsKu7OFT50hUqfUX4u50mXMmtBFwdHuxcYn5Xhe6ql9eMSt8HFG8fOZaponjeuoKDwd2F7qjyq3QgrQ+0SpmVmJnjAE9SNb5waSLzLr1xp323uq6F6Di/AuF5P8X4Z4GGvywqNBpjN5pjAD8P2DmVb2O5KaUeEHSqu6eIpK8rZSH7A16zOdL7PGsL6/4qwE0z9D5JADDzm84FL8RcNA9dlQSBGkfDOAyrAa1bMjqZ6gGDlxwcIPIHZ/pT2Qduf01dBrbL7Dd7E4NVbHbRvr92u4WwZ5gkLWRzGwCUaGLJl85fmcIzc9FfnsiroTKuCD37u3tbaEFiJPdBeE1c+bl+rbeDKZZ2rKlHz5n0Wb+ful+XtM75cJ7jZ83ofmz23ZR5W97QWXe76hWg6BdLjX7eJF25LCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7c52f04c93eeba10ef5130fdfaba101f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attach HKCAD form to Certification Case">b1b1784893eeba10ef5130fdfaba105d</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:06:07</sys_created_on>
+        <sys_id>bc1b0d0c936afa10ef5130fdfaba106d</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:11:15</sys_updated_on>
+        <ui_id>509f1572-5287-42db-93a4-54e280566a21</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bc1b0d0c936afa10ef5130fdfaba106d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT IN5deb898093aafa10ef5130fdfaba109f,9deb898093aafa10ef5130fdfaba10a0,d1eb898093aafa10ef5130fdfaba10a1"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>b1b1784893eeba10ef5130fdfaba105d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.medical_profile.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:42</sys_created_on>
+        <sys_id>5deb898093aafa10ef5130fdfaba109f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>bcb86ad9-a78b-4535-bde1-56a23f6a707c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>b1b1784893eeba10ef5130fdfaba105d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:42</sys_created_on>
+        <sys_id>9deb898093aafa10ef5130fdfaba10a0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f78ff43e-80f4-426b-a6c2-d504ce3511b0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>b1b1784893eeba10ef5130fdfaba105d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.category}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:42</sys_created_on>
+        <sys_id>d1eb898093aafa10ef5130fdfaba10a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:42</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f286f6ec-0923-4892-878d-c54c47feb7e0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b1b1784893eeba10ef5130fdfaba105d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:16:20</sys_created_on>
+        <sys_id>60f1bc8893eeba10ef5130fdfaba10ce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:16:20</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b1b1784893eeba10ef5130fdfaba105d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:16:19</sys_created_on>
+        <sys_id>6cf1bc8893eeba10ef5130fdfaba10c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:16:19</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b1b1784893eeba10ef5130fdfaba105d"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=integrated,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from>9a41b6c2ff12101088e94ee9453bf1a4</copied_from>
+        <copied_from_name/>
+        <description/>
+        <flow_priority/>
+        <internal_name>attach_hkcad_form_to_certification_case</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛CX Medical Case Record","reference":"x_snc_cm_medical_cx_medical_case","reference_display":"CX Medical Case","type":"reference","base_type":"reference","usedInstances":{"07d1e647-4c48-4ce9-a2af-88264bc0a4c1":["target_record"],"509f1572-5287-42db-93a4-54e280566a21":["record"]},"attributes":{}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛CX Medical Case Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_snc_cm_medical_cx_medical_case","column_name":"number","usedInstances":{"509f1572-5287-42db-93a4-54e280566a21":["ah_subject",null]}},{"name":"Created_1.current.medical_profile.name","label":"Trigger - Record Created➛CX Medical Case Record➛Medical Profile➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_snc_cm_medical_medical_profiles","column_name":"name","usedInstances":{"509f1572-5287-42db-93a4-54e280566a21":[null]}},{"name":"Created_1.current.category","label":"Trigger - Record Created➛CX Medical Case Record➛Category","reference":"","reference_display":"Category","type":"choice","base_type":"choice","parent_table_name":"x_snc_cm_medical_cx_medical_case","column_name":"category","choices":[{"label":"-- None --","used":false,"image":"","reference":false,"rawLabel":"-- None --","selected":false,"missing":false,"value":""},{"label":"Pre-Employment Certification","used":false,"image":"","reference":false,"rawLabel":"Pre-Employment Certification","selected":false,"missing":false,"value":"Pre-Employment Certification","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Certification Renewal","used":false,"image":"","reference":false,"rawLabel":"Certification Renewal","selected":false,"missing":false,"value":"Certification Renewal","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Routine","used":false,"image":"","reference":false,"rawLabel":"Routine","selected":false,"missing":false,"value":"Routine","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Specialist","used":false,"image":"","reference":false,"rawLabel":"Specialist","selected":false,"missing":false,"value":"Specialist","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Others","used":false,"image":"","reference":false,"rawLabel":"Others","selected":false,"missing":false,"value":"Others","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Incident Related","used":false,"image":"","reference":false,"rawLabel":"Incident Related","selected":false,"missing":false,"value":"Incident Related","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Internal Clearance","used":false,"image":"","reference":false,"rawLabel":"Internal Clearance","selected":false,"missing":false,"value":"Internal Clearance","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}},{"label":"Medical Clearance","used":false,"image":"","reference":false,"rawLabel":"Medical Clearance","selected":false,"missing":false,"value":"Medical Clearance","parameters":{"name":"x_snc_cm_medical_cx_medical_case","dependent_values":[""]}}],"usedInstances":{"509f1572-5287-42db-93a4-54e280566a21":[null]}}]</label_cache>
+        <master>true</master>
+        <name>Attach HKCAD form to Certification Case</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Attach HKCAD form to Certification Case">b1b1784893eeba10ef5130fdfaba105d</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2962b08c93eeba10ef5130fdfaba1072</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_variable_value action="delete_multiple" query="document_key=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=2962b08c93eeba10ef5130fdfaba1072^sys_idNOT IN2d62b08c93eeba10ef5130fdfaba1074"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>2962b08c93eeba10ef5130fdfaba1072</id>
+        <name>Attach HKCAD form to Certification Case</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>2d62b08c93eeba10ef5130fdfaba1074</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:18:18</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=2d62b08c93eeba10ef5130fdfaba1074"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=2962b08c93eeba10ef5130fdfaba1072^sys_idNOT INa162b08c93eeba10ef5130fdfaba10f9,e162b08c93eeba10ef5130fdfaba1077"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attach HKCAD form to Certification Case">2962b08c93eeba10ef5130fdfaba1072</model>
+        <model_id>2962b08c93eeba10ef5130fdfaba1072</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_2962b08c93eeba10ef5130fdfaba1072</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>a162b08c93eeba10ef5130fdfaba10f9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:43</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a162b08c93eeba10ef5130fdfaba10f9"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Attach HKCAD form to Certification Case">2962b08c93eeba10ef5130fdfaba1072</model>
+        <model_id>2962b08c93eeba10ef5130fdfaba1072</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_2962b08c93eeba10ef5130fdfaba1072</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>e162b08c93eeba10ef5130fdfaba1077</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:43</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=e162b08c93eeba10ef5130fdfaba1077"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=2962b08c93eeba10ef5130fdfaba1072^sys_idNOT IN6d62f08c93eeba10ef5130fdfaba108d"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Attach HKCAD form to Certification Case">2962b08c93eeba10ef5130fdfaba1072</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>6d62f08c93eeba10ef5130fdfaba108d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:43</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VYXW/iOBT9K1GediRGygeU0rcZ2tFWmmlXlNldqaoix7kGaxOHTZy0zKj/fa/zASEJFEo6S1+qxnbuPT4591yb+5+6T1zw9Qt9Slwf9J7OhYRIEH+6XAAOSzXsCBKouYAIj8gwWuoXMkqgp7MoDKYQLHwicTEjfoyDYeRBpF+YPT0lfgJ3y/jaw0j4fhamiKkX0/j85MSCOjRwAvA4Jb5Dn9b/klgt9XiMSZZ/Fm+M/9a+5Qu0cb6AzrnvRSD0i/uHnr4gEaaSCsbP2hRXWCijZGSBQW3TtizDsM77pntmu6bl2QQMAwPWealhly30rDcOTxKEB96KkwZzERDvVvjL1Yo5Ep+zFJCnmP/A6OeGWscAsVPI51aPTsFIPkznIadwu5A8FPlIjjOfDP0kEDc5fsUlMJL4suQSR5IY48FCQVYgCkTsbh4+TsqEX7jIdldM+iGSv3oiUkbcTSTEinDGfaTeybmJwyTK0E+uxreTS+evT9Px71cTZ3J1N51cj6dXl/pzti/n30RFzBEWWJx8O88rAXzh4KsPKJLARTQ9PaYRX8hPVPK0VOBzb63qcSg8nrHSUDYtp+JNZZe73yVtw9gqblrJWAqcYowZBr+++SOCj1cYNFwGuD1tDJHkDHWsXuhtPGkTEPCIjByq7bMzQjwgW7Ttsoq2q+y0wJctRFUZ2KXyYmQfmfcN438SemFir9V5EHrgX67D6Tg5m6HyuVgkUrH1SISMHRk6xPOcCo9qKWJ6Sfj53prqf1n3USIwhLP6Qk31Z0SuGP3KY9zAPdZuyVYWEufZ1yLkJBFaiJ8S/2g0iSKl39IN2XVAZgXH7A58oLIiC/Y9rj5943HMxayCepU0Y6WRc5UO5aWVW8pzx0cmf+iy9JukpzUya23s4No2TcZcYJYxVJVtGrbLTGNoDAjzbMOgVqW2m2C2opQ1SbxJjR9W4XEmRn8P6dUpLsAb1WrYS0bppgZLEpRECiMZdwPN7AiapaDVDNE+yBFXssyHLzfVuWtrHZ8YiJcSfMPb1xjVgj0ckPnhI5rxK9zPJfSfWRQmwqvbkYqpcaGtV2i/Ffx96NAJWRjBbgCbK07JA9e0l8IlYtmB+9nMdEfQBwNNz0a/cwejkUuJxdjwbAiWWXO/NYxWbO/C9V5QW9om120O2CqctE1vB3jfEQAbPngwwOMdsBBmq//lc+/D6R7nIByEGjm+8rKG4c187kE51221N1Kn6/o+tuLZ+YgOzOGQDvEegxXP+uASs28NyGh4Zp8PahXfgLILpmxh5pfcbuJlnAHZ4gbf86nTutK/pWxjkFK1o8O7tMBzbPYOyZNUOqX6LFpmKmGk3YTi4/V6nXYH2ACzK25X7XofFOrDam8Lww3lvHFewNSfcXwjtTpnbmHl5K5UNZGkm3s9+koF/fPBiNntFsNGbRazBrMd5skfL/askHRrrbWdM/YVfNpaN1sPBq+QcE0m1RPDjiNNV6SYnZNivR0p9tHHqLIWt94jXwP2HbWw7FxxTB9TOcEJWdW8L0MNJzRMonGmFb8tgqe5S03OASn18byMCTWV/VjXrnaRJpSVgn8tkPwE3uhmOKwVB6jTa1Q1KXR7AwZvSAYDe8t5eFS/AbcBegHvybetg6sibSuynb3rsLj1mK3dqyLZTUXs2Zc63XV7czpu163t6aVdH994dt3fW1CcaEt5+A/Ov5RKiB8AAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=2962b08c93eeba10ef5130fdfaba1072^sys_idNOT IN25ebc98093aafa10ef5130fdfaba1080,6962f08c93eeba10ef5130fdfaba108a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attach HKCAD form to Certification Case">2962b08c93eeba10ef5130fdfaba1072</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:43</sys_created_on>
+        <sys_id>25ebc98093aafa10ef5130fdfaba1080</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:43</sys_updated_on>
+        <ui_id>509f1572-5287-42db-93a4-54e280566a21</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=25ebc98093aafa10ef5130fdfaba1080"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Copy Attachment">30fe6cdb0f973300dfd3694e68767e5a</action_type>
+        <action_type_parent display_value="Copy Attachment">95849c2a9353130079b5925cf67ffb91</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>30fe6cdb0f973300dfd3694e68767e5a</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Attach HKCAD form to Certification Case">2962b08c93eeba10ef5130fdfaba1072</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>6962f08c93eeba10ef5130fdfaba108a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:18:18</sys_updated_on>
+        <ui_id>07d1e647-4c48-4ce9-a2af-88264bc0a4c1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/82V227iMBCGXwX5OkWBQFK4Q6BqV7ttpbaqVqqqyLHHYMk5rOO0sIh333ESSIDSg9TVVtyQmbH9zz/+koc1kZyMiWACfMYjV4wCz3NdLrjnjwbgnwd+AENKHJLQGLCSGkPZIobEhBpYqjmmnqgqbK43BJ+7AzbyoB/Rngti2PNcwQW1T30fS7nMM0VX9/WKbz+mk9nZbDrpDb0zkeq4m3GBZWwhFdeQkPHDo0MyqvFwA5qM1wep96pXNAKFpbdpoRl0JrsuOjfbLl5p0Kwym9IgAE9mUId+1pvetOK4wOrsOQSWBhIOKFBQlYNDYppwalK9ImOjCwxooPw6UatdxUImBvcjtnaZyz94qNd3WueOSb7Kw0YiaSXD2lssmrQLxIwaeosnMlNoqLZni1QyyCsPOQhaKDNtx6qC68zINKmWGBqp7epUFXFyVflFdhtsh4qRIkc5kNn+bUd1e+J2kT7vzLqQSWlVnVQpo6pVClSzxYUEVU5YKgjLATl2QFpGhbFS16SQd8fDqYIvjQcUlKONaZbJZB5mOn2SpQzsKu7OFT50hUqfUX4u50mXMmtBFwdHuxcYn5Xhe6ql9eMSt8HFG8fOZaponjeuoKDwd2F7qjyq3QgrQ+0SpmVmJnjAE9SNb5waSLzLr1xp323uq6F6Di/AuF5P8X4Z4GGvywqNBpjN5pjAD8P2DmVb2O5KaUeEHSqu6eIpK8rZSH7A16zOdL7PGsL6/4qwE0z9D5JADDzm84FL8RcNA9dlQSBGkfDOAyrAa1bMjqZ6gGDlxwcIPIHZ/pT2Qduf01dBrbL7Dd7E4NVbHbRvr92u4WwZ5gkLWRzGwCUaGLJl85fmcIzc9FfnsiroTKuCD37u3tbaEFiJPdBeE1c+bl+rbeDKZZ2rKlHz5n0Wb+ful+XtM75cJ7jZ83ofmz23ZR5W97QWXe76hWg6BdLjX7eJF25LCgAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6962f08c93eeba10ef5130fdfaba108a"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=2962b08c93eeba10ef5130fdfaba1072^sys_idNOT IN79ebc98093aafa10ef5130fdfaba10d2,bdebc98093aafa10ef5130fdfaba10d2,f1ebc98093aafa10ef5130fdfaba10d3"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2962b08c93eeba10ef5130fdfaba1072</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.number}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:44</sys_created_on>
+        <sys_id>79ebc98093aafa10ef5130fdfaba10d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f78ff43e-80f4-426b-a6c2-d504ce3511b0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2962b08c93eeba10ef5130fdfaba1072</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.medical_profile.name}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:44</sys_created_on>
+        <sys_id>bdebc98093aafa10ef5130fdfaba10d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>bcb86ad9-a78b-4535-bde1-56a23f6a707c</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>2962b08c93eeba10ef5130fdfaba1072</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{Created_1.current.category}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 05:09:44</sys_created_on>
+        <sys_id>f1ebc98093aafa10ef5130fdfaba10d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>f286f6ec-0923-4892-878d-c54c47feb7e0</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2962b08c93eeba10ef5130fdfaba1072</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>a562f08c93eeba10ef5130fdfaba1058</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:18:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_2962b08c93eeba10ef5130fdfaba1072</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:18</sys_created_on>
+        <sys_id>e162b08c93eeba10ef5130fdfaba10f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 03:18:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_2962b08c93eeba10ef5130fdfaba1072"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>b1b1784893eeba10ef5130fdfaba105d</sys_id>
+        <latest_snapshot>2962b08c93eeba10ef5130fdfaba1072</latest_snapshot>
+        <compiler_build>glide-zurich-07-01-2025__patch5-12-17-2025_01-05-2026_2218.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b1b1784893eeba10ef5130fdfaba105d^sys_idNOT INf962f08c93eeba10ef5130fdfaba10e2"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"type":"PlanProxy","persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"f962f08c93eeba10ef5130fdfaba10e2","name":"plan","plan_signature":null}}</plan>
+        <plan_id>b1b1784893eeba10ef5130fdfaba105d</plan_id>
+        <snapshot>084c4d0493aafa10ef5130fdfaba10c5</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-15 03:18:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f962f08c93eeba10ef5130fdfaba10e2</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-15 05:09:44</sys_updated_on>
+        <trigger display_value="">f9eb0d8093aafa10ef5130fdfaba1015</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b1b1784893eeba10ef5130fdfaba105d"/>
+</record_update>
