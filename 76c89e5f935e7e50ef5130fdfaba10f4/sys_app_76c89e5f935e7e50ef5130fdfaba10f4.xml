@@ -15,7 +15,7 @@
         <license_model>none</license_model>
         <logo>e3e85edf935e7e50ef5130fdfaba1034</logo>
         <menu/>
-        <name>CM Medical </name>
+        <name>CM Airline Medical v2</name>
         <package_json/>
         <private>false</private>
         <restrict_table_access>false</restrict_table_access>
@@ -32,9 +32,9 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-01-13 02:50:14</sys_created_on>
         <sys_id>76c89e5f935e7e50ef5130fdfaba10f4</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-01-13 02:50:59</sys_updated_on>
+        <sys_updated_on>2026-04-08 01:38:53</sys_updated_on>
         <template/>
         <trackable>true</trackable>
         <uninstall_blocked>false</uninstall_blocked>

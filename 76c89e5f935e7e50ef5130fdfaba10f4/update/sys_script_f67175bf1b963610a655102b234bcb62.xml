@@ -64,9 +64,9 @@
         <sys_mod_count>4</sys_mod_count>
         <sys_name>Update MedProfile Notes on Case Status</sys_name>
         <sys_overrides/>
-        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_package display_value="CM Airline Medical v2" source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
         <sys_policy/>
-        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope display_value="CM Airline Medical v2">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
         <sys_update_name>sys_script_f67175bf1b963610a655102b234bcb62</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-01-14 13:33:18</sys_updated_on>

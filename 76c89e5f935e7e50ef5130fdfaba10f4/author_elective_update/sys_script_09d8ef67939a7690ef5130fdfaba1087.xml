@@ -51,7 +51,7 @@
     <sys_translated_text action="DELETE" query="documentkey=09d8ef67939a7690ef5130fdfaba1087"/>
     <sys_update_version action="INSERT_OR_UPDATE">
         <action>DELETE</action>
-        <application display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</application>
+        <application display_value="CM Airline Medical v2">76c89e5f935e7e50ef5130fdfaba10f4</application>
         <file_path/>
         <instance_id>cd63322e2b34be90eafcfcd2ce91bfd8</instance_id>
         <instance_name>cm2z</instance_name>
@@ -86,10 +86,10 @@
         <sys_metadata>09d8ef67939a7690ef5130fdfaba1087</sys_metadata>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>Disable x_snc_cm_medical_medical_profile</sys_name>
-        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_package display_value="CM Airline Medical v2" source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
         <sys_parent display_value="Medical Profiles">62891a97939e7e50ef5130fdfaba10c0</sys_parent>
         <sys_policy/>
-        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope display_value="CM Airline Medical v2">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
         <sys_scope_delete display_value="">86e72843f0424624806fcfa87717a910</sys_scope_delete>
         <sys_update_name>sys_script_09d8ef67939a7690ef5130fdfaba1087</sys_update_name>
         <sys_update_version display_value="sys_script_09d8ef67939a7690ef5130fdfaba1087">4dd8ef67939a7690ef5130fdfaba10a9</sys_update_version>

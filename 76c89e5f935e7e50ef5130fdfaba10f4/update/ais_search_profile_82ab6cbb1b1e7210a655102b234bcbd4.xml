@@ -16,9 +16,9 @@
         <sys_id>82ab6cbb1b1e7210a655102b234bcbd4</sys_id>
         <sys_mod_count>3</sys_mod_count>
         <sys_name>CX Medical Case Search Profile </sys_name>
-        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_package display_value="CM Airline Medical v2" source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
         <sys_policy/>
-        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope display_value="CM Airline Medical v2">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
         <sys_update_name>ais_search_profile_82ab6cbb1b1e7210a655102b234bcbd4</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
         <sys_updated_on>2026-01-15 08:14:35</sys_updated_on>

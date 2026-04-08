@@ -9,9 +9,9 @@
         <sys_id>208970bbd516b210df91ff84adb46404</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
-        <sys_package display_value="CM Medical " source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
+        <sys_package display_value="CM Airline Medical v2" source="x_snc_cm_medical">76c89e5f935e7e50ef5130fdfaba10f4</sys_package>
         <sys_policy/>
-        <sys_scope display_value="CM Medical ">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
+        <sys_scope display_value="CM Airline Medical v2">76c89e5f935e7e50ef5130fdfaba10f4</sys_scope>
         <sys_suggestion_reader_group_id display_value="Suggested Query Reader Group for Starter Workspace - Workspace Search">248970bbdd16b21028df0f75896fe907</sys_suggestion_reader_group_id>
         <sys_suggestion_reader_id display_value="User History Reader">1ee419777320001052c7d5fdbdf6a7ad</sys_suggestion_reader_id>
         <sys_update_name>m2m_sys_suggestion_reader_sys_suggestion_reader_group_208970bbd516b210df91ff84adb46404</sys_update_name>
